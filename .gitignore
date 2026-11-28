@@ -1,0 +1,7 @@
+ua-leaderboard
+ua-leaderboard-amd64
+ua-leaderboard-arm64
+stats.json
+stats.json.tmp
+__pycache__/
+*.pyc
